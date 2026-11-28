@@ -14,6 +14,9 @@ Releasing is a deliberate, tagged action — see [RELEASING.md](RELEASING.md).
   semantic matching for rollup and cross-session waste, with a visible
   deterministic fallback and no initiative-title disclosure to Anthropic.
 
+- Corrected Sonnet 5 cost estimates to Anthropic's permanent rates of
+  $2 per million input tokens and $10 per million output tokens.
+
 ## [0.2.0] — 2026-08-14
 
 The first release since `0.1.0` (2026-07-13), and a large one: **twelve
